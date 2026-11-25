@@ -36,7 +36,7 @@ export default function Navbar() {
               : "bg-transparent border-transparent"
           )}
         >
-          <a href="#top" dir="ltr" className="flex items-center gap-2 font-display text-xl font-black tracking-tight md:text-2xl">
+          <a href="/" dir="ltr" className="flex items-center gap-2 font-display text-xl font-black tracking-tight md:text-2xl">
             <Image src="/logo.png" alt="DotCome" width={32} height={32} priority className="h-7 w-7 md:h-8 md:w-8" />
             <span>{he.brand.name}</span>
           </a>
@@ -57,7 +57,7 @@ export default function Navbar() {
 
           <div className="flex items-center gap-3">
             <a
-              href="#contact"
+              href="/#contact"
               className="rounded-full bg-neon-gradient px-4 py-2 text-sm font-semibold text-ink-950 shadow-[0_8px_30px_-8px_rgba(139,92,246,0.6)] transition-all duration-300 hover:scale-[1.08] hover:shadow-[0_15px_45px_-10px_rgba(139,92,246,0.9)] md:px-6 md:py-2.5 md:text-base"
             >
               {he.nav.cta}
@@ -105,7 +105,7 @@ export default function Navbar() {
             </nav>
 
             <motion.a
-              href="#contact"
+              href="/#contact"
               onClick={close}
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}

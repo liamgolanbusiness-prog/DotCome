@@ -6,11 +6,12 @@ export const he = {
 
   nav: {
     links: [
-      { href: "#services", label: "שירותים" },
-      { href: "#process", label: "תהליך" },
-      { href: "#work", label: "עבודות" },
-      { href: "#about", label: "עלינו" },
-      { href: "#contact", label: "צרו קשר" },
+      { href: "/#services", label: "שירותים" },
+      { href: "/#process", label: "תהליך" },
+      { href: "/#work", label: "עבודות" },
+      { href: "/solutions", label: "פתרונות" },
+      { href: "/#about", label: "עלינו" },
+      { href: "/#contact", label: "צרו קשר" },
     ],
     cta: "בואו נדבר",
   },
